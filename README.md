@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="TAPE Cybersecurity — Explore. Learn. Stay secure." width="100%">
+<img src="assets/banner.png" alt="TAPE Cybersecurity" width="100%">
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=1200&color=8FD9B6&center=true&vCenter=true&width=620&lines=Practical+cybersecurity%2C+learned+in+public.;Explore.+Learn.+Stay+secure.;Small+steps.+Bigger+security." alt="Practical cybersecurity, learned in public.">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=1200&color=8FD9B6&center=true&vCenter=true&width=620&lines=%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F+%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C.;%D0%A3%D1%87%D1%83%D1%81%D1%8C+%D0%B8+%D0%B4%D0%B5%D0%BB%D1%8E%D1%81%D1%8C+%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BE.;%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B5+%D1%88%D0%B0%D0%B3%D0%B8.+%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B5+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8." alt="Практическая кибербезопасность.">
 
 <br><br>
 
@@ -19,20 +19,21 @@
 
 ```bash
 tape@sec:~$ whoami
-> 3+ years of hands-on cybersecurity study
-> a bit of everything: pentest · blue team · OSINT · networks
-> anonymous by choice: the work speaks, not the face
+> 3+ года изучаю кибербезопасность на практике
+> всего понемногу: пентест · blue team · OSINT · сети
+> анонимно по своему выбору: говорит работа, а не лицо
 
 tape@sec:~$ cat mission.txt
-> Building a free cybersecurity course, module by module.
-> Every lesson = video + notes + hands-on lab.
+> Делаю бесплатный курс по кибербезопасности, урок за уроком.
+> Каждый урок = видео + конспект + все команды.
 ```
 
-### `> current_mission`
+### `> lessons`
 
-```text
-[■□□□]  Module 01 · Penetration Testing   part 1 of 4   in progress
-```
+| # | Урок | Материалы |
+|---|---|---|
+| 01 | **Nmap:** находим открытые порты | [📄 конспект и шпаргалка](https://github.com/TapeXSec/nmap-course) |
+| 02 | **Gobuster:** находим скрытые страницы | *скоро* |
 
 ### `> toolkit`
 
@@ -49,14 +50,14 @@ tape@sec:~$ cat mission.txt
 
 ### `> principles`
 
-- **Hands-on first.** Everything is tested in a lab before it gets published.
-- **No fluff.** Steps, commands and the *why* behind them.
-- **Legal only.** Own lab, HackTheBox, TryHackMe. Never systems you don't have permission to test.
+- **Сначала практика.** Всё проверяю в лабе, прежде чем публиковать.
+- **Без воды.** Шаги, команды и объяснение, *почему* так.
+- **Только свои цели.** Своя лаба, HackTheBox, TryHackMe.
 
 ---
 
 <div align="center">
 
-<sub>Research · Learn · Practice · Improve · Stay secure</sub>
+<sub>Исследуй · Учись · Практикуйся · Улучшай · Будь в безопасности</sub>
 
 </div>
