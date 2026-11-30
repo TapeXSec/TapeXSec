@@ -32,7 +32,6 @@ tape@sec:~$ cat mission.txt
 | # | Урок | Ссылка |
 |---|---|---|
 | 01 | **Nmap:** находим открытые порты | [📖 Открыть урок](https://github.com/TapeXSec/nmap-course) |
-| 02 | **Gobuster:** находим скрытые страницы | *скоро* |
 
 ### `> toolkit`
 
